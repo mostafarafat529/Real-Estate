@@ -1,0 +1,208 @@
+import { IMAGES } from '../utils/formatters';
+
+export const projects = [
+  {
+    id: 'proj-1',
+    regionKey: 'east-cairo',
+    name: { ar: 'بالم فيو ريزيدنس', en: 'Palm View Residence' },
+    locationId: 'fifth-settlement',
+    location: { ar: 'التجمع الخامس، القاهرة الجديدة', en: 'Fifth Settlement, New Cairo' },
+    developer: { ar: 'الدار للتطوير العمراني', en: 'Al-Dar Urban Developments' },
+    status: { ar: 'المرحلة الأخيرة متاحة', en: 'Final Phase Available' },
+    startingPrice: 9800000,
+    areaAcres: { ar: '١٢٠ فدان', en: '120 Feddan' },
+    delivery: { ar: '٢٠٢٦ – ٢٠٢٧', en: '2026 – 2027' },
+    paymentPlan: { ar: '١٠٪ مقدم وتقسيط حتى ٨ سنوات', en: '10% Down Payment, Up to 8 Years' },
+    shortDesc: {
+      ar: 'مجتمع سكني منخفض الكثافة في قلب المربع الذهبي بالتجمع الخامس، ٨٢٪ منه مساحات خضراء وبحيرات صناعية.',
+      en: 'Low-density architectural sanctuary in Golden Square, Fifth Settlement, dedicating 82% of its footprint to botanical gardens and lagoons.',
+    },
+    overview: {
+      ar: 'يمتد مشروع بالم فيو ريزيدنس على مساحة ١٢٠ فداناً في قلب التجمع الخامس، صُمم بالتعاون مع مكاتب استشارية عالمية ليقدم توازناً نادراً بين الخصوصية والهدوء، مع شبكة طرق تحت الأرض خالية من السيارات داخل المناطق السكنية.',
+      en: 'Spanning 120 feddans in the heart of Fifth Settlement, Palm View Residence pairs contemporary limestone architecture with car-free pedestrian boulevards, shaded botanical parks, and private lakeside clusters.',
+    },
+    unitTypes: {
+      ar: ['شقق سكنية (١٤٠ – ٢٣٠ م²)', 'دوبلكس بحديقة (٢٦٠ م²)', 'فلل مستقلة (٣٨٠ – ٥٢٠ م²)'],
+      en: ['Apartments (140 – 230 sqm)', 'Garden Duplexes (260 sqm)', 'Standalone Villas (380 – 520 sqm)'],
+    },
+    facilities: {
+      ar: ['نادي اجتماعي ورياضي خاص', 'بحيرات كريستال لاجونز', 'ممشى دراجات ٤ كم', 'منطقة تجارية ومطاعم راقية', 'أمن وحراسة ذكية ٢٤/٧', 'محطة شحن سيارات كهربائية'],
+      en: ['Private Clubhouse & Spa', 'Crystal Lagoons', '4 km Cycling Track', 'Curated Dining Promenade', '24/7 Smart Security', 'EV Charging Stations'],
+    },
+    masterplanZones: {
+      ar: ['منطقة الفلل المطلة على اللاجون', 'الحديقة المركزية والممشى', 'مباني الشقق البوتيك', 'النادي الصحي والمنطقة التجارية'],
+      en: ['Lagoon Villa Enclave', 'Central Botanical Spine', 'Boutique Residence Quarters', 'Clubhouse & Retail Pavilion'],
+    },
+    images: [IMAGES.villaPool, IMAGES.compoundAerial, IMAGES.interiorLiving, IMAGES.courtyardVilla],
+  },
+  {
+    id: 'proj-2',
+    regionKey: 'west-cairo',
+    name: { ar: 'ذا كوارتر زايد', en: 'The Quarter Zayed' },
+    locationId: 'sheikh-zayed',
+    location: { ar: 'الشيخ زايد الجديدة', en: 'New Sheikh Zayed' },
+    developer: { ar: 'مجموعة زايد العقارية', en: 'Zayed Signature Holdings' },
+    status: { ar: 'طرح حصري جديد', en: 'New Exclusive Launch' },
+    startingPrice: 12500000,
+    areaAcres: { ar: '٨٥ فدان', en: '85 Feddan' },
+    delivery: { ar: '٢٠٢٧', en: '2027' },
+    paymentPlan: { ar: '٥٪ مقدم وتقسيط على ٧ سنوات', en: '5% Down Payment, 7-Year Plan' },
+    shortDesc: {
+      ar: 'تطوير عمراني راقٍ في الشيخ زايد الجديدة يركز على التاون هاوس والبنتهاوس بتصميمات حجرية دافئة.',
+      en: 'An intimate New Sheikh Zayed enclave of sandstone townhouses and panoramic penthouses designed around shaded courtyards.',
+    },
+    overview: {
+      ar: 'في قلب الامتداد العمراني الأرقى بغرب القاهرة، يقدم مشروع ذا كوارتر زايد وحدات سكنية فاخرة تستلهم جمال الحجر المصري الدافئ، مع إطلالات مفتوحة وقرب مباشر من وصلة دهشور ومطار سفنكس.',
+      en: 'Positioned in West Cairo’s fastest-appreciating corridor, The Quarter Zayed celebrates tactile Egyptian sandstone, recessed timber shading, and seamless access to Dahshur Link and Sphinx International Airport.',
+    },
+    unitTypes: {
+      ar: ['تاون هاوس (٢٤٠ – ٢٨٥ م²)', 'توين هاوس (٣١٠ م²)', 'بنتهاوس بتراس (٢٧٠ – ٣٣٠ م²)'],
+      en: ['Townhouses (240 – 285 sqm)', 'Twin Houses (310 sqm)', 'Terrace Penthouses (270 – 330 sqm)'],
+    },
+    facilities: {
+      ar: ['كلوب هاوس بوتيك', 'ملاعب بادل وتنس', 'مساحات عمل مشتركة هادئة', 'حدائق عضوية', 'أمن وبوابات ذكية'],
+      en: ['Boutique Clubhouse', 'Padel & Tennis Courts', 'Private Co-Working Lounge', 'Organic Landscapes', 'Smart Gated Access'],
+    },
+    masterplanZones: {
+      ar: ['صفوف التاون هاوس الشرقية', 'نادي الجولف المصغر والحدائق', 'مربع البنتهاوس البانورامي', 'البوابة الرئيسية والخدمات'],
+      en: ['Eastern Townhouse Terraces', 'Botanical Gardens & Padel', 'Panoramic Penthouse Quarter', 'Main Gate & Hospitality Hub'],
+    },
+    images: [IMAGES.townhouseExterior, IMAGES.interiorLiving, IMAGES.villaPool],
+  },
+  {
+    id: 'proj-3',
+    regionKey: 'new-capital',
+    name: { ar: 'سيليا ليكس العاصمة', en: 'Celia Lakes Capital' },
+    locationId: 'new-capital',
+    location: { ar: 'الحي السكني R7، العاصمة الإدارية الجديدة', en: 'R7 District, New Administrative Capital' },
+    developer: { ar: 'الأهرام للتطوير العقاري', en: 'Al-Ahram Premier Developments' },
+    status: { ar: 'استلام فوري متاح', en: 'Ready Units Available' },
+    startingPrice: 8200000,
+    areaAcres: { ar: '١٦٠ فدان', en: '160 Feddan' },
+    delivery: { ar: 'استلام فوري والمرحلة الثانية ٢٠٢٧', en: 'Immediate & Phase II 2027' },
+    paymentPlan: { ar: '١٥٪ مقدم وتقسيط حتى ٩ سنوات', en: '15% Down Payment, Up to 9 Years' },
+    shortDesc: {
+      ar: 'مجتمع سكني متكامل في قلب الحي R7 بالعاصمة الإدارية على مقربة من النهر الأخضر والحي الدبلوماسي.',
+      en: 'A flagship R7 New Capital community overlooking tranquil water canals and the Green River skyline.',
+    },
+    overview: {
+      ar: 'يجمع سيليا ليكس بين التصميم العمراني المتطور والبنية التحتية الذكية للعاصمة الإدارية الجديدة، مع ممرات مائية صالحة للتنزه ونادٍ رياضي دولي ومدرسة دولية داخل حدود المشروع.',
+      en: 'Celia Lakes blends sustainable New Capital infrastructure with navigable water promenades, low-rise residential clusters, an international sports club, and an integrated educational campus.',
+    },
+    unitTypes: {
+      ar: ['شقق سكنية (١٣٥ – ٢٢٠ م²)', 'دوبلكس (٢٥٠ م²)', 'توين هاوس وفلل (٣١٠ – ٤٦٠ م²)'],
+      en: ['Apartments (135 – 220 sqm)', 'Duplexes (250 sqm)', 'Twin Houses & Villas (310 – 460 sqm)'],
+    },
+    facilities: {
+      ar: ['قنوات مائية ممتدة', 'مدرسة دولية متكاملة', 'مركز طبي متخصص', 'مول تجاري مفتوح', 'مواقف سيارات تحت الأرض'],
+      en: ['Continuous Water Canals', 'International School', 'Medical Wellness Center', 'Open-Air Retail Promenade', 'Underground Parking'],
+    },
+    masterplanZones: {
+      ar: ['جزيرة الفلل والتوين هاوس', 'المحور المائي المركزي', 'المجمعات السكنية الشمالية', 'الحي التعليمي والتجاري'],
+      en: ['Villa & Twin House Island', 'Central Canal Promenade', 'Northern Residence Blocks', 'Educational & Retail Plaza'],
+    },
+    images: [IMAGES.compoundAerial, IMAGES.courtyardVilla, IMAGES.interiorLiving],
+  },
+  {
+    id: 'proj-4',
+    regionKey: 'coastal',
+    name: { ar: 'سوليمار باي رأس الحكمة', en: 'Solimar Bay Ras El Hekma' },
+    locationId: 'north-coast',
+    location: { ar: 'رأس الحكمة، الساحل الشمالي', en: 'Ras El Hekma, North Coast' },
+    developer: { ar: 'مجموعة البحر المتوسط للاستثمار', en: 'Mediterranean Heritage Group' },
+    status: { ar: 'المرحلة البحرية الأولى', en: 'Seafront Phase I' },
+    startingPrice: 14500000,
+    areaAcres: { ar: '٢١٠ فدان', en: '210 Feddan' },
+    delivery: { ar: 'صيف ٢٠٢٧', en: 'Summer 2027' },
+    paymentPlan: { ar: '١٠٪ مقدم وتقسيط ٨ سنوات', en: '10% Down Payment, 8 Years' },
+    shortDesc: {
+      ar: 'منتجع ساحلي مصمم على مصاطب متدرجة تضمن رؤية البحر من ٩٠٪ من الوحدات على شاطئ رأس الحكمة.',
+      en: 'A terraced Mediterranean sanctuary in Ras El Hekma engineered so 90% of residences enjoy uninterrupted sea views.',
+    },
+    overview: {
+      ar: 'يمتد سوليمار باي على واجهة شاطئية بطول ١.٢ كيلومتر في أجمل خلجان رأس الحكمة، ويضم فندقاً بوتيكياً ومارينا لليخوت ووحدات سكنية مبنية من الحجر الطبيعي المتناغم مع الطبيعة الساحلية.',
+      en: 'Occupying 1.2 km of pristine shoreline in Ras El Hekma, Solimar Bay pairs natural limestone architecture with a boutique seaside hotel, yacht marina, and multi-tiered crystal lagoons.',
+    },
+    unitTypes: {
+      ar: ['شاليهات فاخرة (١٣٠ – ١٨٥ م²)', 'تاون هاوس بحري (٢٢٥ م²)', 'فلل صف أول (٣٨٠ – ٥٥٠ م²)'],
+      en: ['Luxury Chalets (130 – 185 sqm)', 'Beach Townhouses (225 sqm)', 'Front-Row Villas (380 – 550 sqm)'],
+    },
+    facilities: {
+      ar: ['شاطئ رملي خاص ١.٢ كم', 'فندق بوتيك ٥ نجوم', 'نادي شاطئي ومطاعم', 'مارينا يخوت', 'بحيرات لاجون قابلة للسباحة'],
+      en: ['1.2 km Sandy Beach', '5-Star Boutique Hotel', 'Beach Club & Fine Dining', 'Private Yacht Marina', 'Swimmable Lagoons'],
+    },
+    masterplanZones: {
+      ar: ['الصف الأول للفلل الشاطئية', 'مصاطب اللاجون والمارينا', 'الفندق البوتيك والممشى', 'منطقة الشاليهات المرتفعة'],
+      en: ['Front-Row Seafront Villas', 'Lagoon & Marina Terraces', 'Boutique Hotel & Boardwalk', 'Elevated Chalet Ridges'],
+    },
+    images: [IMAGES.northCoast, IMAGES.villaPool, IMAGES.interiorLiving],
+  },
+  {
+    id: 'proj-5',
+    regionKey: 'new-capital',
+    name: { ar: 'كورت يارد المستقبل سيتي', en: 'Courtyard Mostakbal City' },
+    locationId: 'mostakbal',
+    location: { ar: 'المستقبل سيتي، شرق القاهرة', en: 'Mostakbal City, East Cairo' },
+    developer: { ar: 'أركان للتطوير والعمارة', en: 'Arkan Architecture & Dev' },
+    status: { ar: 'إنشاءات متقدمة', en: 'Advanced Construction' },
+    startingPrice: 7400000,
+    areaAcres: { ar: '٦٥ فدان', en: '65 Feddan' },
+    delivery: { ar: '٢٠٢٦', en: '2026' },
+    paymentPlan: { ar: '١٠٪ مقدم وتقسيط ٧ سنوات', en: '10% Down Payment, 7 Years' },
+    shortDesc: {
+      ar: 'تصميم عمراني يعتمد على الأفنية الداخلية الخضراء والهدوء في قلب المستقبل سيتي.',
+      en: 'Courtyard-oriented residential architecture delivering calm family living in Mostakbal City.',
+    },
+    overview: {
+      ar: 'يستلهم مشروع كورت يارد روح العمارة المصرية الأصيلة في تنظيم الأفنية الظليلة والحدائق المشتركة، مما يوفر مناخاً معتدلاً وإطلالات خضراء لجميع الوحدات السكنية والتجارية.',
+      en: 'Drawing inspiration from classic Egyptian courtyard architecture, Courtyard Mostakbal City arranges residences around shaded garden squares that naturally cool outdoor living spaces.',
+    },
+    unitTypes: {
+      ar: ['شقق سكنية (١٢٥ – ١٩٠ م²)', 'دوبلكس بحديقة (٢٤٠ م²)', 'وحدات تجارية على البوليفارد'],
+      en: ['Apartments (125 – 190 sqm)', 'Garden Duplexes (240 sqm)', 'Boulevard Retail Units'],
+    },
+    facilities: {
+      ar: ['أفنية خضراء مظللة', 'منطقة تجارية متكاملة', 'نادي اجتماعي عائلي', 'حضانة دولية', 'تراك للمشي'],
+      en: ['Shaded Courtyard Parks', 'Integrated Retail Strip', 'Family Clubhouse', 'International Nursery', 'Walking Trails'],
+    },
+    masterplanZones: {
+      ar: ['الأفنية السكنية الثلاثة', 'بوليفارد التسوق والمطاعم', 'المنتزه المركزي', 'النادي الرياضي'],
+      en: ['Three Residential Courtyards', 'Shopping & Dining Boulevard', 'Central Park', 'Sports Pavilion'],
+    },
+    images: [IMAGES.courtyardVilla, IMAGES.townhouseExterior, IMAGES.compoundAerial],
+  },
+  {
+    id: 'proj-6',
+    regionKey: 'coastal',
+    name: { ar: 'جلالة ريدج العين السخنة', en: 'Galala Ridge Ain Sokhna' },
+    locationId: 'ain-sokhna',
+    location: { ar: 'هضبة الجلالة، العين السخنة', en: 'Galala Plateau, Ain Sokhna' },
+    developer: { ar: 'البحر الأحمر للتطوير', en: 'Red Sea Architectural Dev' },
+    status: { ar: 'جاهز للاستلام', en: 'Ready to Move' },
+    startingPrice: 9200000,
+    areaAcres: { ar: '٩٥ فدان', en: '95 Feddan' },
+    delivery: { ar: 'فوري', en: 'Immediate' },
+    paymentPlan: { ar: '٢٠٪ مقدم وتقسيط ٦ سنوات', en: '20% Down Payment, 6 Years' },
+    shortDesc: {
+      ar: 'ملاذ جبلي وبحري على مدار العام في العين السخنة على بعد ساعة واحدة من القاهرة.',
+      en: 'A year-round Red Sea mountain and marina sanctuary just one hour from New Cairo.',
+    },
+    overview: {
+      ar: 'يقع جلالة ريدج على ارتفاع يمنح كافة الشاليهات والبنتهاوس إطلالة بانورامية على البحر الأحمر ومارينا الجلالة الدولية، مما يجعله وجهة مثالية لعطلات نهاية الأسبوع طوال العام.',
+      en: 'Perched above the Red Sea coastline, Galala Ridge offers year-round sunshine, crisp mountain breezes, and direct access to the Galala International Yacht Marina.',
+    },
+    unitTypes: {
+      ar: ['شاليهات (١١٥ – ١٦٥ م²)', 'بنتهاوس (٢١٠ م²)', 'تاون هاوس بحري (٢٤٠ م²)'],
+      en: ['Chalets (115 – 165 sqm)', 'Penthouses (210 sqm)', 'Seafront Townhouses (240 sqm)'],
+    },
+    facilities: {
+      ar: ['شاطئ خاص ومارينا', 'مسبح لا متناهٍ مطل على البحر', 'تلفريك ومنطقة ترفيهية قريبة', 'منتجع صحي متكامل'],
+      en: ['Private Beach & Marina', 'Cliffside Infinity Pool', 'Proximity to Galala Cable Car', 'Full-Service Spa'],
+    },
+    masterplanZones: {
+      ar: ['شرفات البنتهاوس العليا', 'نادي الشاطئ والمارينا', 'حديقة الجلالة الصخرية', 'البوابة الرئيسية'],
+      en: ['Upper Penthouse Terraces', 'Beach Club & Marina', 'Galala Botanical Walk', 'Main Resort Gate'],
+    },
+    images: [IMAGES.northCoast, IMAGES.courtyardVilla, IMAGES.interiorLiving],
+  },
+];

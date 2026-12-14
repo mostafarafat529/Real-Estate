@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F8F7F3;
+  --color-surface: #FFFFFF;
+  --color-obsidian: #1C2421;
+  --color-forest: #25352D;
+  --color-gold: #B99A65;
+  --color-beige: #E9E2D7;
+  --color-muted: #77766F;
+
+  --font-serif-en: "Cormorant Garamond", Georgia, serif;
+  --font-sans-en: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-serif-ar: "Amiri", Georgia, serif;
+  --font-sans-ar: "Cairo", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F8F7F3;
+    color: #1C2421;
+  }
+
+  html[dir="rtl"] body {
+    font-family: var(--font-sans-ar);
+  }
+
+  html[dir="ltr"] body {
+    font-family: var(--font-sans-en);
+  }
+
+  .font-display {
+    text-wrap: balance;
+  }
+
+  html[dir="rtl"] .font-display {
+    font-family: var(--font-serif-ar);
+  }
+
+  html[dir="ltr"] .font-display {
+    font-family: var(--font-serif-en);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Swiper subtle custom styling */
+.swiper-pagination-bullet {
+  background: rgba(255, 255, 255, 0.45);
+  opacity: 1;
+  width: 8px;
+  height: 8px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.swiper-pagination-bullet-active {
+  background: #B99A65;
+  transform: scale(1.25);
+}
+
+.dark-pagination .swiper-pagination-bullet {
+  background: rgba(37, 53, 45, 0.25);
+}
+
+.dark-pagination .swiper-pagination-bullet-active {
+  background: #B99A65;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

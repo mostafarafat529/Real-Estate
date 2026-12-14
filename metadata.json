@@ -1,0 +1,6 @@
+{
+  "name": "ELITE ESTATES",
+  "description": "Luxury Egyptian Real Estate & Architectural Properties — اكتشف المكان اللي تستحق تعيش فيه | Discover Exceptional Living.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
